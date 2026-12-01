@@ -1,6 +1,14 @@
 ﻿#requires -Version 5.1
-$root = $args[0]
-if (-not $root) { $root = (Resolve-Path (Join-Path $PSScriptRoot "..\..\..")).Path }
+[CmdletBinding()]
+param(
+    [string]$Root = ""
+)
+
+if ([string]::IsNullOrWhiteSpace($Root)) {
+    $Root = (Resolve-Path (Join-Path $PSScriptRoot "..\..\..")).Path
+}
+$Root = (Resolve-Path $Root).Path
+$root = $Root
 
 $excludeDirs = @(".codeartsdoer", ".staging", ".backup-previous", ".git", ".test-dryrun-tmp", ".test-cleanout-tmp", ".aho-release-marker", "node_modules", "__pycache__", ".env", ".ssh", "official-mirrors")
 $excludeSubDirs = @("docs\plans", "docs\audit", "docs\tasks")

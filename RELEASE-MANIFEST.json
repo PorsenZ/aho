@@ -2,7 +2,7 @@
     "product":  "agents-harness-os",
     "distribution":  "public-demo",
     "version":  "0.5.1",
-    "generated_at":  "2026-12-02T01:19:27.1581518+08:00",
+    "generated_at":  "2026-12-02T01:23:33.0650988+08:00",
     "file_count":  88,
     "files":  [
                   {
@@ -35,7 +35,7 @@
                   },
                   {
                       "path":  "VERSION",
-                      "sha256":  "88FFF28EDCCDEA7916214E5182585BDA12E988B6B697FA37563D84D3EDA8D2C7"
+                      "sha256":  "ABA951626C8690CE493CBC8F018205BB468003F61FBF00FD3D3C71CEBABC0177"
                   },
                   {
                       "path":  ".github/dependabot.yml",
@@ -59,35 +59,35 @@
                   },
                   {
                       "path":  "apps/aho-setup/bin/pack-release.ps1",
-                      "sha256":  "22AD74436AE43F16D979C3F89A078710BA13C16D4982CAD56F46BA0095A0875C"
+                      "sha256":  "2EE703C9CA846B6C0D9CBA6E893CC038596804DD6BABB68CBE69A00201B257E7"
                   },
                   {
                       "path":  "apps/aho-setup/bin/rebuild-manifest.ps1",
-                      "sha256":  "E9ED8A9D62633473B6A7D31EA0EC2800178E5DB44EDC4DDF2F261C6795A968B1"
+                      "sha256":  "0E0D7D988C035FDD7858853878B59F0666BE198A5BBFEB82F1FF936B43CBED0A"
                   },
                   {
                       "path":  "apps/aho-setup/bin/test-release.ps1",
-                      "sha256":  "D2D72264C7A7D64C06837CCF7F2FF51E0968DDD21DEC855578D42EED354E7163"
+                      "sha256":  "C3D5B97983CE32118FA0361519D0D2DC763514AD2EEC46A76FC5DADF4745A9D0"
                   },
                   {
                       "path":  "apps/aho-setup/bin/verify-release.ps1",
-                      "sha256":  "8A4C672A442FAA8F0DFF3BBF578462F77A8197506CACA7EB4F3082166088AC07"
+                      "sha256":  "55F0E2359420684118217977C87928A412BE5F4CDD17B5B349B61EAC3DA1F753"
                   },
                   {
                       "path":  "apps/aho-setup/i18n/en-US.psd1",
-                      "sha256":  "FAF16E4F95128A8FE8029A3C5E798562ED7882022A92255130E660064E672C10"
+                      "sha256":  "1D4767607F49275C748E5DC6DC9B82C3143D2B034E374C9F0A58EE043FEA5642"
                   },
                   {
                       "path":  "apps/aho-setup/i18n/zh-CN.psd1",
-                      "sha256":  "B5808DEFBC4048F6FE893E8F11FAE931D2EBB8D099F05C7A445C9B06F975D847"
+                      "sha256":  "E563A04EB7DD439F504DFF47323C2D0DF067D8A8F0C0FE9A4B60E59DA7A6D653"
                   },
                   {
                       "path":  "apps/aho-setup/lib/AgentsGen.ps1",
-                      "sha256":  "EB8B1D8976D7F22EE7AC28C60CBB1F8170081FD1C8E0650675C7E3394652A38A"
+                      "sha256":  "1204CDF5059B5A3C734B1ADDE18A4F0FCD6DA7979B60A17D666AA1E17A4A4F59"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Backup.ps1",
-                      "sha256":  "6A9EE8DF7713DBEEEC99D5BF8095A228860CDA8AACCA552B66DE98DFAEBB48B2"
+                      "sha256":  "0C598DB50380C7F094206C0EF3CD4B3BD5D92E6BDF981DD6849F3D3CAC765392"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Common.ps1",
@@ -95,71 +95,71 @@
                   },
                   {
                       "path":  "apps/aho-setup/lib/Discover.ps1",
-                      "sha256":  "9A924172A95AC1B96E1C1AF3CCFE19B4AE4AE022F3CE1FB79E703B9655BBF831"
+                      "sha256":  "E379B0291921458246B639DD796948439C6A50D9DA9EE97916A9190E20BD8608"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Doctor.ps1",
-                      "sha256":  "EC48AD06C8BD6F47A422821EE312B9C96F21FB356550747E0E2F3CF89E49EA1C"
+                      "sha256":  "4CE48BCF8A86B7DD6BD097EF3DF0D8C9B0190E1E4944E56BD220038A5B6CF242"
                   },
                   {
                       "path":  "apps/aho-setup/lib/GlobalSetup.ps1",
-                      "sha256":  "31288AAD5A4AC3755F7B5E4E5D887C727BBE0D8793B264A51864BDB1BC5E0B20"
+                      "sha256":  "7DC13D8D84022D72A94654E38C324E0AF5DE1B3F39805DBE4CCD2FEE27AE0B9D"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Hooks.ps1",
-                      "sha256":  "712935E88A775B8A10388E05AF93E1DAB892431C8AABCB94B87B5F7C3A6DBBF8"
+                      "sha256":  "CFFF926CB3F7CE46E4664525F06DD6CDE0E427598A7150D25B1C42EDE19BA255"
                   },
                   {
                       "path":  "apps/aho-setup/lib/I18n.ps1",
-                      "sha256":  "BA03C6FBCFCCCC53676135E171107F3C1FB4D62E8EF2D895D7943C83D1DB623B"
+                      "sha256":  "6494F0125508E7D51435108CCDD67E7668B222666FC7D51400282E0D403AF0D0"
                   },
                   {
                       "path":  "apps/aho-setup/lib/MattSetup.ps1",
-                      "sha256":  "69B1FFA40EA6B09B1D75F190B333E7C2FC85CED6E7E3CE0755716D6C5C4430F6"
+                      "sha256":  "40E719240EF237353535CA91951EE890EEFD91123ED3D3EE8AD0A366C912EC98"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Pack.ps1",
-                      "sha256":  "39ED3589CEC631F2D6C126C7EEE1A539F579C0C048C12219FBE68F7387760B0D"
+                      "sha256":  "89FC0C503311D5D7790D6BC3EEF416C1E3481459366D77DC6FF06C58E283D8DA"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Plan.ps1",
-                      "sha256":  "CE06364821B59214043F1C1E6D721BDA6DF99C456BDB9D0980848B6CAA36821A"
+                      "sha256":  "CC722DC2FF140098BADC5760ADEDB59F9EC531A8DA8F3A6D1BBA147871E51638"
                   },
                   {
                       "path":  "apps/aho-setup/lib/PlatformRegistry.ps1",
-                      "sha256":  "E499BBD5D1EF6FBFDFFED6B0ACCB4923B12AC9EEB95C120778935C2322C5B8BF"
+                      "sha256":  "C1E7F45C614E359CC5AE2348FF53FA5672E27C5C445EBF25A2BCF39C8A1B913A"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Profile.ps1",
-                      "sha256":  "36E2E709FC2E54A51C79FFB55E70CDCD3BB0FAD0BA981641B29C77B3AACAA1F5"
+                      "sha256":  "C5FBAC0C245460EA6CC1DFBE1535F2E2D1882DE43F94A8ED69DDF71D6597BFA3"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Project.ps1",
-                      "sha256":  "50CFF102E6EED5BDE6A0B28057C8D1B30B9825F3ECCA5F77B6E7E2B5FE5711AC"
+                      "sha256":  "84C31C9C1F4069115890747460A73DAB763CC67A07D84D871E8721E510069950"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Report.ps1",
-                      "sha256":  "481469C13B44745074FFC890413AA615DEE465F309F3328D07759ABE2846BBF2"
+                      "sha256":  "340289CF222F6510232722974573B5F37B185D6E47D4CCE3AFFD03599648A81F"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Reseed.ps1",
-                      "sha256":  "3952D6E5A9B8F82A920922C5EE60A974E05767303E08A6085D1039D4F62F405C"
+                      "sha256":  "689680CFE50C8F4308BE145039AD33CF57C6B2EFC35E9FECE5A53BD0140FB63E"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Scan.ps1",
-                      "sha256":  "BD403A595030E1D649D5CCE92CBB7458867A023EB8C95D5BCC7410D98DE715F5"
+                      "sha256":  "68B4376B7C6323A80E75E1AC7AAB5CB7A4447E63A995F70B91E5C5981BBC52AD"
                   },
                   {
                       "path":  "apps/aho-setup/lib/SkillAdd.ps1",
-                      "sha256":  "785C12DE890B0ACE0EE44B923B6610EC7918F24CEB9E749087C7ADE02F0BC249"
+                      "sha256":  "5343306C16ABBC5768FD61D2C49E9F9213ECAA3707D2127AF24200A7CDA41D29"
                   },
                   {
                       "path":  "apps/aho-setup/lib/UserActions.ps1",
-                      "sha256":  "C140CC4963B9E81AB9119E5BA6AFBB0F58E3CEE3370949F96F4F78A8C3347498"
+                      "sha256":  "8D1E862DC1CE2B678E50FE476BD49FEE18FADD48B77B362F1D9C18909CA80E3F"
                   },
                   {
                       "path":  "apps/aho-setup/lib/Verify.ps1",
-                      "sha256":  "361C212E52EB4B474753691E45F5FEF19E12710E49A822FB2DAF16F0B4C943FB"
+                      "sha256":  "4F0F15CFB1845ECA5AFE4511307D870839C214D6D3DF7866F07D2FAE6F0B6C77"
                   },
                   {
                       "path":  "apps/aho-setup/packs/demo-core/pack.yaml",
@@ -287,7 +287,7 @@
                   },
                   {
                       "path":  "Global/.agents/skills/aho-installer/references/os-adaptation.md",
-                      "sha256":  "F2DF68B9715570E808EF5F0A9DDD69CFB76D603FCDB522EE03D64CF4ACB4F7D0"
+                      "sha256":  "3275665FAEA94180B97967ACE37DB1E95A53ED9EA99BA63D285B36AB9DBCFD10"
                   },
                   {
                       "path":  "Global/.agents/skills/thinking-language/SKILL.md",
@@ -295,27 +295,27 @@
                   },
                   {
                       "path":  "Global/.claude/README.md",
-                      "sha256":  "E8D34A3125FC4DC507DB37C68CE4A51DA0CFB95FEE73F96D1B4353ECD21D01C9"
+                      "sha256":  "013B42A76EF2E008336C9525A56BA9A4C1DFD734042F290484339939186C8159"
                   },
                   {
                       "path":  "Global/.cline/mcp.json",
-                      "sha256":  "2CBAE59C018307BCECF3883D6E7A550E87BE167CB73FB78DA63BBE687C868E75"
+                      "sha256":  "0469AB315FDA4A9E1ECE41C23617381433FE62AD5508FC304178E106F0EA7955"
                   },
                   {
                       "path":  "Global/.codex/README.md",
-                      "sha256":  "FA9BBFBF87AFED3A90B95EF491CC499DB1A0A80D05F3CFA84B992C4064FCE0A0"
+                      "sha256":  "5F5730DD4637B0217D4D39517508C11C175E40935E28DE1CF3417560578BAB2C"
                   },
                   {
                       "path":  "Global/.grok/README.md",
-                      "sha256":  "4EA910BD0B603A5C0DA3E9A3E8A02BAEED3E240535A4D94718BCF1594FFD36B0"
+                      "sha256":  "C98B90266F09E3B947D49054EADF306C59A7FBA7DD745AD81D5D535C6763FC3F"
                   },
                   {
                       "path":  "Global/.opencode/README.md",
-                      "sha256":  "71BB94D0BDCAA15B379FF6078CCA739841E7D1DD66E82A5FF052FF7C73CA1166"
+                      "sha256":  "2F8FC57BF35BC29F6DFE26755233D80848A1969E3EB974B4DBF3C28A495D36BB"
                   },
                   {
                       "path":  "your-project/.mcp.json",
-                      "sha256":  "196CC77AD62B91491BDFBD7499DB64751C0E89EB1A3138B274F3611E543B9117"
+                      "sha256":  "D8E397AF03B5B032F21D0AA967086F0C78B33C87B76F2E9898AE0A144DF7DE02"
                   },
                   {
                       "path":  "your-project/AGENTS.md",
@@ -335,7 +335,7 @@
                   },
                   {
                       "path":  "your-project/.agents/agents/demo.md",
-                      "sha256":  "42A3547C81CE3CA4C9970C655AC378DFB14919EE2356C9347C938AC294B62A06"
+                      "sha256":  "236671989CD75925011C757F381C6ECF426865CA365227703AB3EAACEFD91573"
                   },
                   {
                       "path":  "your-project/.agents/skills/aho-installer/SKILL.md",
@@ -343,7 +343,7 @@
                   },
                   {
                       "path":  "your-project/.agents/skills/aho-installer/references/os-adaptation.md",
-                      "sha256":  "F2DF68B9715570E808EF5F0A9DDD69CFB76D603FCDB522EE03D64CF4ACB4F7D0"
+                      "sha256":  "3275665FAEA94180B97967ACE37DB1E95A53ED9EA99BA63D285B36AB9DBCFD10"
                   },
                   {
                       "path":  "your-project/.agents/skills/demo-hello/SKILL.md",
