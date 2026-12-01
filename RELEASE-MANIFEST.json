@@ -1,8 +1,8 @@
 {
     "product":  "agents-harness-os",
     "distribution":  "public-demo",
-    "version":  "0.5.0",
-    "generated_at":  "2026-08-12T09:17:06.3477574+08:00",
+    "version":  "0.5.1",
+    "generated_at":  "2026-12-02T01:19:27.1581518+08:00",
     "file_count":  88,
     "files":  [
                   {
@@ -15,7 +15,7 @@
                   },
                   {
                       "path":  "CHANGELOG.md",
-                      "sha256":  "36280F6A8A81D2D76D77CA5708758760E933DCDF1720A30A7532A820AD820943"
+                      "sha256":  "073AAF10DA0A29B1F671BDD938106FB090734423B65A349125671314C59777A0"
                   },
                   {
                       "path":  "CONTRIBUTING.md",
@@ -27,7 +27,7 @@
                   },
                   {
                       "path":  "README.md",
-                      "sha256":  "048AF2886D5231E720356F847008DD96407EC95914B3647978525D29EE9E7960"
+                      "sha256":  "7D529074C99A69C729E42C413B9DFA8C0B57DBF22C33FB15A46418661844866D"
                   },
                   {
                       "path":  "SECURITY.md",
@@ -35,7 +35,7 @@
                   },
                   {
                       "path":  "VERSION",
-                      "sha256":  "C2F2FC398169DFAF4B6A16077A5938B7361AEFAC1143F532B17EA18C3229CF3A"
+                      "sha256":  "88FFF28EDCCDEA7916214E5182585BDA12E988B6B697FA37563D84D3EDA8D2C7"
                   },
                   {
                       "path":  ".github/dependabot.yml",

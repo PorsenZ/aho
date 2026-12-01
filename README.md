@@ -1,18 +1,18 @@
-# agents-harness-os (public demo release)
+# agents-harness-os (aho)
 
 A safe, idempotent installer that projects a single source of truth (`.agents/`) into multiple AI coding agent platforms (Claude Code, OpenCode, CodeArts, Grok, and more).
 
-**Version:** 0.5.0 (public demo)  
+**Version:** 0.5.1 (public beta)  
 **License:** Apache-2.0  
-**Status:** Public demo release — not a 1.0 production release.
+**Status:** Public beta — pre-1.0, profiles and command surface may still change.
 
-> **Generated tree — do not hand-edit.** This tree is produced by the `pack-release.ps1` pack script from the private development repository. Fixes must go back to the source, not into this tree.
+> **Release tree.** Everything under `apps/`, `Global/` and `your-project/` is produced by `apps/aho-setup/bin/pack-release.ps1` and validated against `RELEASE-MANIFEST.json` by `verify-release.ps1`. Please open a pull request instead of editing generated files in place.
 
 ## Quick start (5 minutes)
 
 ```powershell
 # 1. Clone this repository to a local path
-git clone <this-repo-url> aho-demo
+git clone https://github.com/PorsenZ/aho.git aho-demo
 cd aho-demo
 
 # 2. Preview the install plan (read-only, writes nothing)
